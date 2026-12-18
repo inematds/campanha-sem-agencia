@@ -56,9 +56,9 @@ The kit comes as a folder with the script, the prompts and an example. It needs 
 ```bash
 git clone https://github.com/inematds/campanha-sem-agencia
 cd campanha-sem-agencia
-python3 -m unittest discover -s testes      # 20 testes
-python3 campanha.py                         # pergunta uma coisa por vez
-python3 campanha.py --temas                 # as 11 datas/temas prontos
+python3 -m unittest discover -s testes      # 20 tests
+python3 campanha.py                         # asks one thing at a time
+python3 campanha.py --temas                 # the 11 ready-made dates/themes
 python3 campanha.py --de exemplos/cafe/respostas.json --saida exemplos/cafe/minha-campanha
 ```
 

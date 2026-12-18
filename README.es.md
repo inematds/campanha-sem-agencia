@@ -56,9 +56,9 @@ No hay instalador. El kit es una carpeta con el script, las instrucciones y un e
 ```bash
 git clone https://github.com/inematds/campanha-sem-agencia
 cd campanha-sem-agencia
-python3 -m unittest discover -s testes      # 20 testes
-python3 campanha.py                         # pergunta uma coisa por vez
-python3 campanha.py --temas                 # as 11 datas/temas prontos
+python3 -m unittest discover -s testes      # 20 pruebas
+python3 campanha.py                         # pregunta una cosa a la vez
+python3 campanha.py --temas                 # las 11 fechas/temas listos
 python3 campanha.py --de exemplos/cafe/respostas.json --saida exemplos/cafe/minha-campanha
 ```
 
