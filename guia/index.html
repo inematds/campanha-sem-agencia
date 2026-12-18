@@ -280,6 +280,8 @@
   .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
 
 /* só as cenas deste guia */
+.so-pedidos{margin:28px 0}.so-pedidos pre{white-space:pre-wrap;font:.88rem/1.55 "JetBrains Mono",monospace;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:6px 0 14px}
+.sp-et{margin:14px 0 0}
 .ci-quadro{position:relative;aspect-ratio:9/12;max-width:240px;margin:8px auto;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
 .ci-fundo{position:absolute;inset:0}
 .ci-outono{background:linear-gradient(160deg,#7c2d12,#b45309 60%,#fde68a)}
@@ -336,11 +338,11 @@
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copiar o pedido e começar</a>
-<a class="btn ghost" href="#jeitos">Ver os 3 trabalhos</a>
+<a class="btn ghost" href="#so-pedidos">Só os pedidos, sem IA</a>
 </div>
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Kit grátis. O CapCut também baixa grátis; a IA dele usa créditos.</span></li>
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Os pedidos servem para colar direto no CapCut, sem instalar nada além dele.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Sem Claude Code nem Codex? Os pedidos estão na página, prontos para colar no CapCut.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>20 de 20 testes do kit passando, em 18/12/2026.</span></li>
 </ul>
 </div>
@@ -419,7 +421,7 @@
 <section id="jeitos"><div class="wrap">
 <p class="kicker">Os 3 trabalhos</p>
 <h2>O que cada profissional fazia, e onde isso fica no CapCut</h2>
-<p class="sub">Cada animação mostra uma etapa com o exemplo do kit: o bolo de laranja de um café de bairro, numa campanha de Natal.</p>
+<p class="sub">Cada animação mostra uma etapa com o exemplo do kit: o bolo de um café de bairro, numa campanha de Natal.</p>
 <div class="jeitos-l">
 <article class="jeito-l">
 <div class="scan cena-img" data-cena="5"><div class="ctl"><span>A imagem, do outono ao Natal</span><button data-btn="" type="button">Pausar</button></div>
@@ -522,7 +524,7 @@
 <div class="questao">
 <h3 class="q-tit">2. Quanto isso custa?</h3>
 <p class="sub">O kit é grátis. O CapCut PC baixa grátis, mas a IA dele (gerar imagem, gerar vídeo) usa créditos. Este guia não traz preço: confira o valor no seu próprio CapCut, porque ele muda.</p>
-<figure class="largo m"><img alt="Notebook com um programa de edição de vídeo aberto, linha do tempo com várias faixas e a prévia vertical de um produto" height="507" loading="lazy" src="assets/questao-creditos.jpg" width="760"/></figure>
+<figure class="largo m"><img alt="Notebook num balcão de café com um programa de edição de vídeo mostrando uma fatia de bolo de laranja em cenário de Natal; ao lado, a mesma fatia de verdade" height="507" loading="lazy" src="assets/questao-creditos.jpg" width="760"/></figure>
 <div class="duas">
 <div class="bloco">
 <h3>Onde se gasta</h3>
@@ -547,14 +549,14 @@
 <section id="precisa"><div class="wrap">
 <p class="kicker">Antes de começar</p>
 <h2>O que você precisa ter, e o que o kit não promete</h2>
-<p class="sub"><strong>Só quer os pedidos?</strong> Eles estão prontos para copiar em <a href="https://github.com/inematds/campanha-sem-agencia/blob/main/prompts/PROMPTS.md" target="_blank" rel="noopener">PROMPTS.md</a>: troque o que está entre colchetes e cole no CapCut.</p>
+<p class="sub"><strong>Só quer os pedidos?</strong> Eles estão <a href="#so-pedidos">nesta página</a>: troque o que está entre colchetes e cole no CapCut.</p>
 <div class="duas">
 <div class="bloco">
 <h3>Você precisa de</h3>
 <ul class="lista sim">
 <li><div><strong>Um computador com o CapCut PC.</strong><span>É a versão de computador do CapCut, que baixa grátis. A IA dele usa créditos.</span></div></li>
 <li><div><strong>Uma foto ou a descrição do seu produto.</strong><span>Quanto mais parecida com o real, melhor a imagem que sai.</span></div></li>
-<li><div><strong>Para o jeito mais fácil, o Claude Code ou o Codex.</strong><span>São IAs que rodam programas no seu computador, sempre pedindo licença. O kit roda com Python 3.8 ou mais novo (Python é a linguagem em que ele foi escrito); testado em Linux, com Python 3.12, em 18/12/2026.</span></div></li>
+<li><div><strong>Para o jeito mais fácil, o Claude Code ou o Codex.</strong><span>São IAs que rodam programas no seu computador, sempre pedindo licença. Elas instalam o que faltar para o kit rodar, com o seu sim.</span></div></li>
 </ul>
 </div>
 <div class="bloco">
@@ -573,7 +575,7 @@
 <p class="kicker">Na prática</p>
 <h2>Para começar, cole este pedido na sua IA</h2>
 <ol class="tres">
-<li><p>Abra o Claude Code ou o Codex numa pasta sua.</p></li>
+<li><p>Sem IA no computador? Pule para <a href="#so-pedidos">os pedidos prontos</a> logo abaixo. Com IA: abra o Claude Code ou o Codex numa pasta sua.</p></li>
 <li><p>Cole o pedido. A IA lê o kit e explica em linguagem simples o que ele faz.</p></li>
 <li><p>Diga sim e responda as perguntas sobre o seu negócio, uma por vez.</p></li>
 <li><p>Abra o CapCut PC e cole os pedidos do roteiro, uma etapa de cada vez.</p></li>
@@ -587,10 +589,25 @@
 <pre id="pedidoTxt">Leia o repositório https://github.com/inematds/campanha-sem-agencia (o README, o prompts/PROMPTS.md e o campanha.py). Me explique em linguagem simples o que ele faz e o que ele não faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois me faça as perguntas do campanha.py uma por vez (o meu negócio, o produto, a data, para quem é, a oferta), rode o campanha.py com as minhas respostas e me mostre o roteiro.md e o criterio.md. Se eu não souber a oferta, deixe em branco: não invente preço nem desconto. Me diga onde colar cada pedido no CapCut PC, uma etapa de cada vez.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="bloco so-pedidos" id="so-pedidos">
+<h3>Sem Claude Code nem Codex: copie direto para o CapCut</h3>
+<p class="mut">Troque o que está entre colchetes e cole cada pedido no lugar indicado do CapCut PC, uma etapa por vez.</p>
+<p class="sp-et"><b>1. A imagem</b> · no estúdio de design</p>
+<pre>Foto publicitária para um negócio do tipo [café / salão / loja]. Produto: [o seu produto, do jeito que ele é]. Cena: [a data: Natal, Dia das Mães, verão…]. O produto é o herói: grande, nítido, no centro, com luz de estúdio limpa e contraluz suave. Ao redor: [2 ou 3 elementos da data]. Paleta: [as cores da sua marca]. Fundo simples. Formato vertical 9:16. Deixe espaço livre em cima para o título. Sem texto escrito na imagem, sem logotipo, sem pessoas reconhecíveis.</pre>
+<p class="sp-et"><b>2. O vídeo</b> · no estúdio de vídeo, a partir da imagem aprovada</p>
+<pre>Use a imagem aprovada como primeiro quadro. Movimento de 5 a 8 segundos: a câmera se aproxima devagar do produto; o cenário se mexe de leve, a luz brilha uma vez no produto. Nada novo aparece no quadro e o produto não muda de forma. Formato 9:16.</pre>
+<p class="sp-et"><b>3. A montagem</b> · peça ao EditPilot, uma linha por vez</p>
+<pre>Junte o vídeo com a imagem no fim (2 segundos parada).
+Coloque o título em cima, em letras grandes: [nome do negócio] — [a sua oferta].
+Coloque legenda automática em português.
+Ponha uma música de fundo calma e baixa.
+Exporte em 9:16, na melhor qualidade.</pre>
+<p class="mut">A troca de tema (a peça de outono que vira peça de Natal) e a lista do que conferir antes de postar estão nos <a href="https://github.com/inematds/campanha-sem-agencia/blob/main/prompts/PROMPTS.md" target="_blank" rel="noopener">pedidos completos</a>.</p>
+</div>
 <div class="cartoes3">
-<div class="bloco"><h3>Quer só os pedidos, sem instalar?</h3><p class="mut">Abra o <a href="https://github.com/inematds/campanha-sem-agencia/blob/main/prompts/PROMPTS.md" target="_blank" rel="noopener">PROMPTS.md</a>, troque o que está entre colchetes e cole no CapCut.</p></div>
+<div class="bloco"><h3>Quer só entender, sem instalar?</h3><p class="mut">Os pedidos <a href="#so-pedidos">acima</a> já funcionam sozinhos. A versão completa, com a troca de tema, está nos <a href="https://github.com/inematds/campanha-sem-agencia/blob/main/prompts/PROMPTS.md" target="_blank" rel="noopener">pedidos prontos</a>.</p></div>
 <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: o kit é uma pasta com o script, os pedidos e um exemplo. O repositório é <a href="https://github.com/inematds/campanha-sem-agencia" target="_blank" rel="noopener">github.com/inematds/campanha-sem-agencia</a>.</p></div>
-<div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos e os arquivos estão no <a href="https://github.com/inematds/campanha-sem-agencia/blob/main/README.md" target="_blank" rel="noopener">README</a>. Para montar do zero, veja o <a href="https://github.com/inematds/campanha-sem-agencia/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos e os arquivos estão nas <a href="https://github.com/inematds/campanha-sem-agencia/blob/main/README.md" target="_blank" rel="noopener">instruções técnicas</a>. Para montar o kit do zero, veja <a href="https://github.com/inematds/campanha-sem-agencia/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">como construir (playbook)</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -616,7 +633,7 @@
 <p class="kicker">Perguntas</p>
 <h2>Perguntas antes de começar</h2>
 <div class="faq">
-<details><summary>Preciso programar?</summary><p>Não. Você pode só copiar os pedidos prontos e colar no CapCut. Se quiser o roteiro com o nome do seu negócio, a sua IA faz as perguntas e roda o kit por você.</p></details>
+<details><summary>Preciso programar?</summary><p>Não. Você pode só copiar <a href="#so-pedidos">os pedidos prontos</a> e colar no CapCut. Se quiser o roteiro com o nome do seu negócio, a sua IA faz as perguntas e roda o kit por você.</p></details>
 <details><summary>A IA do CapCut é grátis?</summary><p>Não. O programa baixa grátis, mas gerar imagem e vídeo usa créditos. Confira o valor no seu CapCut antes de começar.</p></details>
 <details><summary>Funciona no celular?</summary><p>Os pedidos são texto e servem em qualquer lugar, mas este guia foi pensado para o CapCut de computador, onde ficam o estúdio de design, o estúdio de vídeo e o EditPilot.</p></details>
 <details><summary>E se no meu CapCut o modelo tiver outro nome?</summary><p>Use o modelo de imagem ou de vídeo que aparecer para você. Os pedidos descrevem o resultado, não dependem de um modelo só.</p></details>
@@ -626,7 +643,7 @@
 </div></div></section>
 
 <section class="fecho"><div class="wrap">
-<h2>Você faria a campanha do seu negócio sozinho, ou ainda prefere contratar alguém?</h2>
+<h2>Você faria a campanha do seu negócio por conta própria, ou ainda prefere contratar alguém?</h2>
 <p>O kit Campanha sem agência é grátis no inema.club, direto na internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar o pedido e começar</a></div>
 <p class="tresv"><a href="https://github.com/inematds/campanha-sem-agencia/blob/main/prompts/PROMPTS.md" target="_blank" rel="noopener">Os pedidos prontos</a><a href="https://github.com/inematds/campanha-sem-agencia/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir do zero (playbook)</a><a href="https://github.com/inematds/campanha-sem-agencia" target="_blank" rel="noopener">O kit no GitHub</a></p>
