@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campanha sem agência — a campanha do seu negócio, feita por você no CapCut</title>
+<meta name="description" content="A campanha que pedia designer, videomaker e editor cabe num notebook com o CapCut. Pedidos prontos para cada etapa e a lista do que só você decide. Kit grátis.">
+<meta property="og:title" content="Campanha sem agência: imagem, vídeo e montagem feitos por você">
+<meta property="og:description" content="Os pedidos prontos para fazer a campanha do seu negócio no CapCut PC. Grátis no inema.club.">
+<meta property="og:image" content="https://inematds.github.io/campanha-sem-agencia/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/campanha-sem-agencia/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/campanha-sem-agencia/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/campanha-sem-agencia/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+  /* cenas (novo-guia.py): base comum; o desenho de cada cena vem do <style> do corpo */
+  .scan [data-at]{opacity:.16;transition:opacity .3s,transform .3s,background .3s,border-color .3s}
+  .scan [data-at].on{opacity:1}
+  .scan .ctl>span{min-width:0}.scan .ctl button{flex:none;min-height:32px}
+  .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .q-img img{display:block;width:100%;height:100%;object-fit:cover}
+  .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
+
+/* só as cenas deste guia */
+.ci-quadro{position:relative;aspect-ratio:9/12;max-width:240px;margin:8px auto;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+.ci-fundo{position:absolute;inset:0}
+.ci-outono{background:linear-gradient(160deg,#7c2d12,#b45309 60%,#fde68a)}
+.ci-natal{background:linear-gradient(160deg,#14532d,#7f1d1d 70%,#facc15)}
+.scan .ci-natal[data-at]{opacity:0}.scan .ci-natal[data-at].on{opacity:1}
+.ci-prod{position:absolute;left:50%;top:56%;transform:translate(-50%,-50%);font-size:4.2rem}
+.scan .ci-prod[data-at]{opacity:1}
+.ci-el{position:absolute;font-size:1.9rem}.ci-el.e1{left:10%;top:24%}.ci-el.e2{right:14%;top:14%}.ci-el.e3{right:10%;bottom:14%}
+.ci-tag{position:absolute;left:8px;right:8px;top:8px;font:600 .75rem Inter,sans-serif;color:#fff;background:#0009;border-radius:8px;padding:4px 6px;text-align:center}
+.ci-leg,.cm-pedido{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:10px 0 0}
+.ci-leg span,.cm-pedido span{font:600 .78rem Inter,sans-serif;border:1px solid var(--line);border-radius:999px;padding:4px 10px}
+.ci-leg span.on,.cm-pedido span.on{border-color:var(--amb);color:var(--amb)}
+.cv-tela{max-width:260px;margin:8px auto}
+.cv-quadro{position:relative;aspect-ratio:9/12;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(160deg,#14532d,#7f1d1d 70%,#facc15)}
+.cv-prod{position:absolute;left:50%;top:55%;transform:translate(-50%,-50%) scale(1);font-size:3.6rem;transition:transform .8s}
+.scan .cv-prod[data-at]{opacity:1}
+.cena-vid .cv-quadro:has(.cv-barra i.on) .cv-prod{transform:translate(-50%,-50%) scale(1.25)}
+.cv-brilho{position:absolute;left:58%;top:38%;font-size:1.8rem}
+.cv-barra{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:10px}
+.cv-barra i{height:8px;border-radius:999px;background:var(--line)}
+.scan .cv-barra i[data-at]{opacity:1}.cv-barra i.on{background:var(--amb)}
+.cv-tempo{display:grid;grid-template-columns:repeat(4,1fr);text-align:right;font:600 .75rem Inter,sans-serif;color:var(--mut);margin:4px 0 0}
+.cm-linha{display:grid;gap:8px;margin:8px 0}
+.cm-faixa{display:flex;align-items:center;gap:8px;min-height:30px;border-bottom:1px dashed var(--line);padding-bottom:6px}
+.cm-faixa b{width:64px;flex:none;font:700 .75rem Sora,sans-serif;text-transform:uppercase;color:var(--mut)}
+.cm-bloco{display:block;height:24px;border-radius:6px;font:600 .75rem Inter,sans-serif;font-style:normal;line-height:24px;padding:0 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#0c0c10}
+.cm-bloco.v{flex:3;background:#ec4899}.cm-bloco.img{flex:1;background:#f9a8d4}
+.cm-bloco.t{flex:1;background:var(--amb)}.cm-bloco.l{flex:1;background:#e9e9ee}.cm-bloco.m{flex:1;background:#38bdf8}
+@media (prefers-reduced-motion: reduce){.cv-prod{transition:none}}
+</style>
+</head>
+<body>
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="logo" href="#top">🎬 Campanha sem agência</a>
+    <span class="sep" aria-hidden="true">|</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Seções"><a href="#jeitos">3 trabalhos</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#prova">Medido</a></nav>
+  <span class="lang" aria-label="Idioma"><a class="on" aria-current="true" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+<div class="h-top">
+<h1>
+<span class="marcao"><span class="nm">Campanha sem agência</span> <span class="esp">imagem, vídeo e montagem no CapCut PC</span></span><span class="vh">: </span>
+<span class="manchete"><span class="l">Antes: três profissionais.</span> <span class="l">Hoje: você e um notebook.</span> <span class="l">A máquina faz o braçal.</span></span>
+</h1>
+<p class="lead">A foto do produto ia para o designer, o vídeo para quem filma e a montagem para o editor: três orçamentos, três agendas, e a data passava. No CapCut PC as três coisas estão no mesmo programa. A Campanha sem agência te dá o pedido pronto de cada etapa e a lista do que só você decide.</p>
+</div>
+<figure class="f2"><img alt="Banner Campanha sem agência: imagem, vídeo e montagem no CapCut, feitos por você" height="788" src="assets/banner.jpg" width="1400"/></figure>
+<div class="h-bot">
+<div class="cta">
+<a class="btn" href="#comecar">Copiar o pedido e começar</a>
+<a class="btn ghost" href="#jeitos">Ver os 3 trabalhos</a>
+</div>
+<ul class="fatos">
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Kit grátis. O CapCut também baixa grátis; a IA dele usa créditos.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Os pedidos servem para colar direto no CapCut, sem instalar nada além dele.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>20 de 20 testes do kit passando, em 18/12/2026.</span></li>
+</ul>
+</div>
+<figure class="f1"><img alt="Balcão de café com uma fatia de bolo e um notebook mostrando a foto do mesmo bolo num cenário de festa" height="733" src="assets/hero.jpg" width="1100"/></figure>
+</div></header>
+
+<main>
+
+
+
+
+<section id="resumo"><div class="wrap"><div class="col">
+<p class="kicker">Em uma frase</p>
+<p class="frase"><strong>Você quer a foto, o cartaz e o vídeo da sua data sem esperar três fornecedores.</strong> Este kit gratuito traz três coisas:</p>
+<ul class="tres-j">
+<li>os pedidos prontos para as três etapas no CapCut PC: a imagem, o vídeo e a montagem;</li>
+<li>a troca de tema: a peça de outono vira peça de Natal sem começar do zero;</li>
+<li>a lista do que só você decide (a oferta, a frase, a cor) e do que conferir antes de postar.</li>
+</ul>
+<p class="mut">Você pode usar só os pedidos, copiando e trocando o que está entre colchetes. Ou deixar a sua IA fazer as perguntas e montar tudo com o nome do seu negócio.</p>
+<h2 style="margin-top:44px">O que é o CapCut PC</h2>
+<p class="sub">O CapCut nasceu como editor de vídeo de celular, da ByteDance, a mesma dona do TikTok, e já passa de 660 milhões de usuários. A versão de computador junta um estúdio de design (onde você cria a imagem), um estúdio de vídeo (onde a imagem ganha movimento) e a linha do tempo (onde você monta). Os modelos de IA de imagem e de vídeo ficam lá dentro.</p>
+
+<p class="analogia"><b>Como no dia a dia:</b> antes você ia à gráfica, ao fotógrafo e à produtora, cada um num bairro. Agora os três atendem no mesmo balcão. Quem diz o que vai no cartaz continua sendo você.</p>
+</div></div></section>
+
+<section id="quem"><div class="wrap">
+<p class="kicker">Para quem</p>
+<h2>É para você se…</h2>
+<div class="publicos">
+<article class="pub"><img alt="Balcão de café com bolo e notebook mostrando a foto do bolo" class="quem-img" height="507" loading="lazy" src="assets/quem-cafe.jpg" width="760"/>
+<h3>Você precisa de peça nova toda semana</h3>
+<p>Café, padaria, loja do bairro. Cada data pede foto, cartaz e vídeo, e agência nunca coube no caixa.</p>
+<p class="usa">Usa: os três pedidos</p></article>
+<article class="pub"><img alt="Bancada de salão de beleza com um celular no tripé mostrando um vídeo vertical" class="quem-img" height="507" loading="lazy" src="assets/quem-salao.jpg" width="760"/>
+<h3>Você já tem peça de outra data</h3>
+<p>Salão, consultório, loja de roupa. A peça de outono ficou boa; você quer a de Natal sem refazer tudo.</p>
+<p class="usa">Usa: a troca de tema</p></article>
+<article class="pub"><img alt="Mesa com bolos de pote embalados, celular e notebook com uma imagem de campanha" class="quem-img" height="507" loading="lazy" src="assets/quem-whats.jpg" width="760"/>
+<h3>Você vende pelo WhatsApp e faz tudo sozinho</h3>
+<p>Bolo de pote, marmita, artesanato. Você quer um vídeo vertical para o status, sem aprender edição.</p>
+<p class="usa">Usa: o pedido da montagem e a lista para conferir</p></article>
+</div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+<figure class="largo topo-sec"><img alt="Os seis itens do kit: pedido da imagem, do vídeo, da montagem, troca de tema, o que só você decide e conferir antes de postar" height="788" loading="lazy" src="assets/banner-grade.jpg" width="1400"/></figure>
+<hr class="risco"/>
+<p class="kicker">Como funciona</p>
+<h2>Como a Campanha sem agência funciona, em 4 passos</h2>
+<p class="sub">Você faz o primeiro e o último. No meio, o kit escreve e a IA do CapCut executa.</p>
+<div class="passos">
+<article class="passo">
+<header><span class="n">1</span><h3>Você conta o básico do negócio</h3></header>
+<div class="quem"><span class="tag">Você</span><p>O nome, o produto que aparece, a data (Natal, Dia das Mães, verão…), para quem é e, se já souber, a oferta. São 9 perguntas curtas; a oferta pode ficar em branco.</p></div>
+<p class="porque"><span>Por quê</span> O pedido bom fala do seu produto de verdade. Pedido genérico dá imagem genérica.</p>
+</article>
+<article class="passo">
+<header><span class="n">2</span><h3>O kit escreve os pedidos</h3></header>
+<div class="quem"><span class="tag prog">O programa</span><p>Monta o roteiro com os três pedidos (imagem, vídeo, montagem), a troca de tema se você tiver peça antiga e a lista do que conferir.</p></div>
+<p class="porque"><span>Por quê</span> Cada pedido já traz o que costuma dar errado: produto que muda de forma, texto torto dentro da imagem, formato errado.</p>
+</article>
+<article class="passo">
+<header><span class="n">3</span><h3>A IA do CapCut faz o braçal</h3></header>
+<div class="quem"><span class="tag ia">A IA</span><p>Você cola cada pedido no lugar certo do CapCut PC: o modelo de imagem cria a foto, o de vídeo dá movimento e o assistente EditPilot monta na linha do tempo.</p></div>
+<p class="porque"><span>Por quê</span> Uma etapa de cada vez: você só passa para a próxima quando gostou da anterior.</p>
+</article>
+<article class="passo">
+<header><span class="n">4</span><h3>Você decide e confere</h3></header>
+<div class="quem"><span class="tag">Você</span><p>Escolhe a melhor opção, escreve a oferta e passa pela lista: produto igual ao real, preço certo, legenda lida palavra por palavra, vídeo visto no celular.</p></div>
+<p class="porque"><span>Por quê</span> A ferramenta não tem o seu gosto nem conhece o seu caixa.</p>
+</article>
+</div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+<p class="kicker">Os 3 trabalhos</p>
+<h2>O que cada profissional fazia, e onde isso fica no CapCut</h2>
+<p class="sub">Cada animação mostra uma etapa com o exemplo do kit: o bolo de laranja de um café de bairro, numa campanha de Natal.</p>
+<div class="jeitos-l">
+<article class="jeito-l">
+<div class="scan cena-img" data-cena="5"><div class="ctl"><span>A imagem, do outono ao Natal</span><button data-btn="" type="button">Pausar</button></div>
+<div class="ci-quadro">
+<div class="ci-fundo ci-outono" data-at="0"></div>
+<div class="ci-fundo ci-natal" data-at="2"></div>
+<span class="ci-prod" data-at="0">🍰</span>
+<span class="ci-el e1" data-at="3">🎄</span><span class="ci-el e2" data-at="3">✨</span><span class="ci-el e3" data-at="3">🌲</span>
+<span class="ci-tag" data-at="4">sem texto na imagem · espaço para o título</span>
+</div>
+<p class="ci-leg"><span data-at="1">1 · produto igual</span><span data-at="2">2 · troca o cenário</span><span data-at="4">3 · pronto para o vídeo</span></p>
+</div>
+<div class="jl-txt">
+<p class="num">Trabalho 1</p>
+<h3>A imagem (o que o designer fazia)</h3>
+<p class="bom">A foto do produto, no clima da data.</p>
+<p>No estúdio de design do CapCut PC você escolhe um modelo de imagem, como o Nano Banana, do Google, ou o GPT Image, da OpenAI, e cola o pedido. O pedido do kit deixa o produto como herói, pede luz de estúdio, o formato certo e nenhum texto dentro da imagem: o título entra depois, na montagem. Se você já tem uma peça de outra data, o pedido de troca de tema mantém o produto igual e troca só o cenário.</p>
+<p class="analogia">Como no dia a dia: o fotógrafo de produto que monta o cenário de Natal em volta do seu bolo, sem mexer no bolo.</p>
+<ul class="chips"><li>estúdio de design</li><li>Nano Banana ou GPT Image</li><li>troca de tema</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan cena-vid" data-cena="5" data-ms="800"><div class="ctl"><span>O vídeo, de 0 a 8 segundos</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cv-tela">
+<div class="cv-quadro"><span class="cv-prod" data-at="0">🍰</span><span class="cv-brilho" data-at="3">✨</span></div>
+<div class="cv-barra"><i data-at="1"></i><i data-at="2"></i><i data-at="3"></i><i data-at="4"></i></div>
+<p class="cv-tempo"><span data-at="1">2 s</span><span data-at="2">4 s</span><span data-at="3">6 s</span><span data-at="4">8 s</span></p>
+</div>
+<p class="ci-leg"><span data-at="1">a câmera chega perto</span><span data-at="3">a luz brilha uma vez</span><span data-at="4">o produto não muda</span></p>
+</div>
+<div class="jl-txt">
+<p class="num">Trabalho 2</p>
+<h3>O vídeo (o que quem filma fazia)</h3>
+<p class="bom">A imagem aprovada ganha movimento.</p>
+<p>No estúdio de vídeo do CapCut PC, a imagem da etapa 1 vira o primeiro quadro e um modelo de vídeo, como o Seedance 2.5, da própria ByteDance, cria de 5 a 8 segundos de movimento. O pedido do kit pede movimento pequeno: a câmera se aproxima, a luz brilha, e nada novo aparece no quadro. Movimento grande é o que mais faz o produto mudar de forma.</p>
+<p class="analogia">Como no dia a dia: o cinegrafista que faz um carrinho lento até o balcão, em vez de sair correndo pela loja.</p>
+<ul class="chips"><li>estúdio de vídeo</li><li>Seedance 2.5</li><li>5 a 8 segundos</li></ul>
+</div>
+</article>
+<article class="jeito-l">
+<div class="scan cena-mon" data-cena="6"><div class="ctl"><span>A montagem, uma linha por vez</span><button data-btn="" type="button">Pausar</button></div>
+<div class="cm-linha">
+<div class="cm-faixa"><b>vídeo</b><i class="cm-bloco v" data-at="0"></i><i class="cm-bloco img" data-at="1"></i></div>
+<div class="cm-faixa"><b>texto</b><i class="cm-bloco t" data-at="2">Café da Esquina — [sua oferta]</i></div>
+<div class="cm-faixa"><b>legenda</b><i class="cm-bloco l" data-at="3">legenda em português</i></div>
+<div class="cm-faixa"><b>música</b><i class="cm-bloco m" data-at="4"></i></div>
+</div>
+<p class="cm-pedido"><span data-at="1">“junte com a imagem no fim”</span><span data-at="2">“título em letras grandes”</span><span data-at="3">“legenda automática”</span><span data-at="4">“música baixa”</span><span data-at="5">“exporte em 9:16” ✓</span></p>
+</div>
+<div class="jl-txt">
+<p class="num">Trabalho 3</p>
+<h3>A montagem (o que o editor fazia)</h3>
+<p class="bom">Você escreve o que quer, o assistente edita.</p>
+<p>Tudo cai numa linha do tempo com várias faixas, como num editor profissional. O EditPilot é um assistente que trabalha nessa linha do tempo: você escreve “tira as pausas”, “coloca legenda”, “melhora a voz”, e ele faz. O kit traz os sete pedidos na ordem, um por vez. Há também um plugin do CapCut dentro do ChatGPT: você descreve o vídeo na conversa e ele começa a montar por lá.</p>
+<p class="analogia">Como no dia a dia: o editor que você orienta sentado ao lado, frase por frase, só que sem hora marcada.</p>
+<ul class="chips"><li>linha do tempo</li><li>EditPilot</li><li>plugin no ChatGPT</li></ul>
+</div>
+</article>
+</div>
+<div class="tabela-wrap">
+<table class="tabela">
+<thead><tr><th></th><th>A imagem</th><th>O vídeo</th><th>A montagem</th></tr></thead>
+<tbody>
+<tr><th>Quem fazia</th><td>designer</td><td>quem filma</td><td>editor</td></tr>
+<tr><th>Onde fica no CapCut PC</th><td>estúdio de design</td><td>estúdio de vídeo</td><td>linha do tempo + EditPilot</td></tr>
+<tr><th>O kit entrega</th><td>o pedido da imagem e o da troca de tema</td><td>o pedido de movimento</td><td>os 7 pedidos na ordem</td></tr>
+<tr><th>Você confere</th><td>o produto igual ao real</td><td>o produto sem mudar de forma</td><td>a oferta, a legenda e o vídeo no celular</td></tr>
+</tbody>
+</table>
+</div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+<p class="kicker">Questões importantes</p>
+<h2>Duas perguntas antes de começar</h2>
+<div class="questao">
+<h3 class="q-tit">1. A IA faz a campanha inteira sozinha?</h3>
+<p class="sub">Não. Ela faz o braçal, rápido. A equipe de três pessoas não sumiu: virou uma pessoa só, com critério. E essa pessoa é você.</p>
+<figure class="largo m"><img alt="Duas provas impressas da mesma peça lado a lado, uma com cores quentes e outra com cores frias, e um marca-texto amarelo sobre a escolhida" height="507" loading="lazy" src="assets/questao-criterio.jpg" width="760"/></figure>
+<div class="duas">
+<div class="bloco">
+<h3>O que a máquina faz</h3>
+<ul class="lista sim">
+<li><div><strong>Cria a imagem e as variações</strong><span>várias opções em pouco tempo, no formato que você pediu.</span></div></li>
+<li><div><strong>Dá movimento à imagem</strong><span>de 5 a 8 segundos, a partir da foto aprovada.</span></div></li>
+<li><div><strong>Faz a edição repetitiva</strong><span>cortar pausa, pôr legenda, melhorar a voz, exportar.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O que continua sendo seu</h3>
+<ul class="lista">
+<li><div><strong>A oferta</strong><span>o que você oferece, por quanto tempo e para quem. O kit deixa esse campo em branco de propósito.</span></div></li>
+<li><div><strong>A frase e a cor</strong><span>se a peça parece o seu negócio ou um anúncio qualquer.</span></div></li>
+<li><div><strong>O que o cliente quer ver</strong><span>o produto de verdade, do jeito que chega na mão dele.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> a batedeira bate a massa mais rápido que o braço. A receita, o ponto e o que vai na vitrine continuam com a confeiteira.</p>
+</div>
+<div class="questao">
+<h3 class="q-tit">2. Quanto isso custa?</h3>
+<p class="sub">O kit é grátis. O CapCut PC baixa grátis, mas a IA dele (gerar imagem, gerar vídeo) usa créditos. Este guia não traz preço: confira o valor no seu próprio CapCut, porque ele muda.</p>
+<figure class="largo m"><img alt="Notebook com um programa de edição de vídeo aberto, linha do tempo com várias faixas e a prévia vertical de um produto" height="507" loading="lazy" src="assets/questao-creditos.jpg" width="760"/></figure>
+<div class="duas">
+<div class="bloco">
+<h3>Onde se gasta</h3>
+<ul class="lista">
+<li><div><strong>Cada imagem gerada</strong><span>e cada nova tentativa.</span></div></li>
+<li><div><strong>Cada vídeo gerado</strong><span>vídeo costuma ser a parte que mais pesa.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Como gastar menos</h3>
+<ul class="lista sim">
+<li><div><strong>Aprove a imagem antes do vídeo</strong><span>o kit faz uma etapa de cada vez por isso.</span></div></li>
+<li><div><strong>Reaproveite a peça antiga</strong><span>a troca de tema muda só o cenário.</span></div></li>
+<li><div><strong>Anote o gasto da campanha</strong><span>está na lista do que conferir antes de postar.</span></div></li>
+</ul>
+</div>
+</div>
+<p class="analogia"><b>Como no dia a dia:</b> a máquina de café do balcão é sua, mas cada cápsula conta. Você não liga a máquina para testar receita que ainda não decidiu.</p>
+</div>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+<p class="kicker">Antes de começar</p>
+<h2>O que você precisa ter, e o que o kit não promete</h2>
+<p class="sub"><strong>Só quer os pedidos?</strong> Eles estão prontos para copiar em <a href="https://github.com/inematds/campanha-sem-agencia/blob/main/prompts/PROMPTS.md" target="_blank" rel="noopener">PROMPTS.md</a>: troque o que está entre colchetes e cole no CapCut.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Você precisa de</h3>
+<ul class="lista sim">
+<li><div><strong>Um computador com o CapCut PC.</strong><span>É a versão de computador do CapCut, que baixa grátis. A IA dele usa créditos.</span></div></li>
+<li><div><strong>Uma foto ou a descrição do seu produto.</strong><span>Quanto mais parecida com o real, melhor a imagem que sai.</span></div></li>
+<li><div><strong>Para o jeito mais fácil, o Claude Code ou o Codex.</strong><span>São IAs que rodam programas no seu computador, sempre pedindo licença. O kit roda com Python 3.8 ou mais novo (Python é a linguagem em que ele foi escrito); testado em Linux, com Python 3.12, em 18/12/2026.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>O kit não promete</h3>
+<ul class="lista">
+<li><div><strong>Gerar a imagem ou o vídeo.</strong><span>Quem gera é a IA do CapCut. O kit escreve os pedidos e a lista.</span></div></li>
+<li><div><strong>Que o produto saia perfeito de primeira.</strong><span>Gere algumas opções e fique com a mais parecida com o real.</span></div></li>
+<li><div><strong>Que os nomes das telas fiquem iguais.</strong><span>O CapCut muda os modelos e os menus com frequência. Use o modelo que aparecer para você.</span></div></li>
+<li><div><strong>Vender mais.</strong><span>O kit tira o trabalho braçal do caminho. A oferta e o cliente continuam sendo seus.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section id="comecar"><div class="wrap"><div class="col">
+<p class="kicker">Na prática</p>
+<h2>Para começar, cole este pedido na sua IA</h2>
+<ol class="tres">
+<li><p>Abra o Claude Code ou o Codex numa pasta sua.</p></li>
+<li><p>Cole o pedido. A IA lê o kit e explica em linguagem simples o que ele faz.</p></li>
+<li><p>Diga sim e responda as perguntas sobre o seu negócio, uma por vez.</p></li>
+<li><p>Abra o CapCut PC e cole os pedidos do roteiro, uma etapa de cada vez.</p></li>
+</ol>
+<div class="pedido">
+<div class="pedido-barra">
+<p>O texto é para a IA. Você não precisa entender, só copiar.</p>
+<button class="btn" id="copiar" type="button">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
+</div>
+<pre id="pedidoTxt">Leia o repositório https://github.com/inematds/campanha-sem-agencia (o README, o prompts/PROMPTS.md e o campanha.py). Me explique em linguagem simples o que ele faz e o que ele não faz. Não instale nem mude nada antes do meu sim. Com o meu sim: baixe o kit numa pasta minha, rode os testes e me mostre que passaram. Depois me faça as perguntas do campanha.py uma por vez (o meu negócio, o produto, a data, para quem é, a oferta), rode o campanha.py com as minhas respostas e me mostre o roteiro.md e o criterio.md. Se eu não souber a oferta, deixe em branco: não invente preço nem desconto. Me diga onde colar cada pedido no CapCut PC, uma etapa de cada vez.</pre>
+</div>
+<span aria-live="polite" class="vh" id="aviso" role="status"></span>
+<div class="cartoes3">
+<div class="bloco"><h3>Quer só os pedidos, sem instalar?</h3><p class="mut">Abra o <a href="https://github.com/inematds/campanha-sem-agencia/blob/main/prompts/PROMPTS.md" target="_blank" rel="noopener">PROMPTS.md</a>, troque o que está entre colchetes e cole no CapCut.</p></div>
+<div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: o kit é uma pasta com o script, os pedidos e um exemplo. O repositório é <a href="https://github.com/inematds/campanha-sem-agencia" target="_blank" rel="noopener">github.com/inematds/campanha-sem-agencia</a>.</p></div>
+<div class="bloco"><h3>É técnico?</h3><p class="mut">Os comandos e os arquivos estão no <a href="https://github.com/inematds/campanha-sem-agencia/blob/main/README.md" target="_blank" rel="noopener">README</a>. Para montar do zero, veja o <a href="https://github.com/inematds/campanha-sem-agencia/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+</div>
+</div></div></section>
+
+<section id="video" data-gv-secao hidden><div class="wrap">
+<p class="kicker">Vídeos</p>
+<h2>Veja o projeto em vídeo</h2>
+<!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
+<!-- VIDEOS:FIM -->
+</div></section>
+
+<section id="prova"><div class="wrap">
+<p class="kicker">Medido</p>
+<h2>Conferido nos testes e nas fontes</h2>
+<div class="numeros">
+<div class="numero"><b>20 de 20</b><span>testes automáticos do kit passando em 18/12/2026: respostas que faltam, formato errado, oferta em branco sem inventar, troca de tema, nada de preço nem desconto nos textos.</span></div>
+<div class="numero"><b>660 milhões</b><span>de usuários do CapCut, número anunciado pela empresa em setembro de 2026.</span></div>
+<div class="numero"><b>11</b><span>datas e temas com cenário e cores prontos no kit (Natal, Dia das Mães, verão…). Outro tema também vale.</span></div>
+</div>
+<p class="sub" style="font-size:.93rem">Fontes: anúncio da empresa (set/2026) para o número de usuários; recursos do CapCut PC conferidos em dezembro de 2026. Testes: pasta testes do kit.</p>
+</div></section>
+
+<section id="perguntas"><div class="wrap"><div class="col">
+<p class="kicker">Perguntas</p>
+<h2>Perguntas antes de começar</h2>
+<div class="faq">
+<details><summary>Preciso programar?</summary><p>Não. Você pode só copiar os pedidos prontos e colar no CapCut. Se quiser o roteiro com o nome do seu negócio, a sua IA faz as perguntas e roda o kit por você.</p></details>
+<details><summary>A IA do CapCut é grátis?</summary><p>Não. O programa baixa grátis, mas gerar imagem e vídeo usa créditos. Confira o valor no seu CapCut antes de começar.</p></details>
+<details><summary>Funciona no celular?</summary><p>Os pedidos são texto e servem em qualquer lugar, mas este guia foi pensado para o CapCut de computador, onde ficam o estúdio de design, o estúdio de vídeo e o EditPilot.</p></details>
+<details><summary>E se no meu CapCut o modelo tiver outro nome?</summary><p>Use o modelo de imagem ou de vídeo que aparecer para você. Os pedidos descrevem o resultado, não dependem de um modelo só.</p></details>
+<details><summary>O kit escreve a oferta para mim?</summary><p>Não, de propósito. A oferta é decisão sua: só você sabe o que cabe no seu caixa. O kit deixa o lugar marcado e lembra de conferir preço e prazo.</p></details>
+<details><summary>Posso usar foto de cliente ou de funcionário?</summary><p>Só com autorização. Os pedidos do kit pedem imagem sem pessoas reconhecíveis e sem marca de outra empresa.</p></details>
+</div>
+</div></div></section>
+
+<section class="fecho"><div class="wrap">
+<h2>Você faria a campanha do seu negócio sozinho, ou ainda prefere contratar alguém?</h2>
+<p>O kit Campanha sem agência é grátis no inema.club, direto na internet.</p>
+<div class="cta"><a class="btn" href="#comecar">Copiar o pedido e começar</a></div>
+<p class="tresv"><a href="https://github.com/inematds/campanha-sem-agencia/blob/main/prompts/PROMPTS.md" target="_blank" rel="noopener">Os pedidos prontos</a><a href="https://github.com/inematds/campanha-sem-agencia/blob/main/PLAYBOOK.md" target="_blank" rel="noopener">Construir do zero (playbook)</a><a href="https://github.com/inematds/campanha-sem-agencia" target="_blank" rel="noopener">O kit no GitHub</a></p>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Rodapé">
+    <span>Campanha sem agência · kit do INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/campanha-sem-agencia" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+<script>
+var T={"temaClaro": "Tema claro", "temaEscuro": "Tema escuro", "copiado": "Copiado", "avisoCopiado": "Pedido copiado.", "selecione": "Selecione o texto e copie", "pausar": "Pausar", "repetir": "Repetir"};
+(function(){
+  var K='campanha-sem-agencia-theme', b=document.body, t=document.getElementById('tema');
+  function rot(){ t.textContent = b.classList.contains('light') ? T.temaEscuro : T.temaClaro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=T.copiado; av.textContent=T.avisoCopiado; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=T.selecione; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+})();
+
+/* Um loop rAF só, parado fora da tela; movimento reduzido = estado final parado. */
+(function(){
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, FIM=3500;
+  var cenas=[].slice.call(document.querySelectorAll('[data-cena]')).map(function(el){
+    var n=+el.getAttribute('data-cena'),passo=+(el.getAttribute('data-ms')||700),btn=el.querySelector('[data-btn]');
+    var s={el:el,passo:passo,total:n*passo+FIM,t:0,vis:false,play:!reduz,btn:btn,its:[].slice.call(el.querySelectorAll('[data-at]'))};
+    btn.onclick=function(){if(s.t>=s.total-1){s.t=0;s.play=true}else s.play=!s.play;btn.textContent=s.play?T.pausar:T.repetir;kick()};
+    if(reduz){s.t=s.total-1;btn.textContent=T.repetir}
+    desenha(s);return s});
+  function desenha(s){var k=Math.floor(s.t/s.passo);s.its.forEach(function(e){var a=+e.getAttribute('data-at');e.classList.toggle('on',k>=a);e.classList.toggle('cur',k===a)})}
+  var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){cenas.forEach(function(s){if(s.el===e.target)s.vis=e.isIntersecting})});kick()},{threshold:.2}):null;
+  cenas.forEach(function(s){if(io)io.observe(s.el);else s.vis=true});
+  var rodando=false,ult=0;
+  function kick(){if(!rodando&&cenas.some(function(s){return s.vis&&s.play})){rodando=true;ult=performance.now();requestAnimationFrame(loop)}}
+  function loop(now){var dt=Math.min(64,now-ult),algum=false;ult=now;cenas.forEach(function(s){if(!s.vis||!s.play)return;algum=true;s.t+=dt;if(s.t>=s.total){if(reduz){s.t=s.total-1;s.play=false;s.btn.textContent=T.repetir}else s.t=0}desenha(s)});if(algum)requestAnimationFrame(loop);else rodando=false}
+  kick();
+})();
+</script>
+</body>
+</html>
