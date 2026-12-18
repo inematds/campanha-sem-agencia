@@ -37,7 +37,8 @@ quadro e o produto não muda de forma. Formato 9:16.
 
 ## Etapa 3 — A montagem (o trabalho do editor)
 
-Onde: linha do tempo do CapCut PC. Peça ao assistente EditPilot, uma linha por vez:
+Onde: linha do tempo do CapCut PC. Peça ao assistente EditPilot, uma linha por vez
+(o que ele não fizer, faça à mão na linha do tempo):
 
 1. Junte o vídeo com a imagem no fim (2 segundos parada).
 2. Coloque o título em cima, em letras grandes: [nome do negócio] — [a sua oferta].

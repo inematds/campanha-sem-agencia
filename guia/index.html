@@ -278,7 +278,7 @@
   .q-img{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
   .q-img img{display:block;width:100%;height:100%;object-fit:cover}
   .cta .btn{text-align:center}.tresv span{color:var(--mut)}.fonte{font-size:.93rem}
-
+.gv{--gv-a:var(--amb,var(--fill,#FACC15));--gv-l:var(--line,#272730);--gv-c:var(--card,#16161e);--gv-m:var(--mut,#9a9aa6);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0c0c10;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e9e9ee)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}
 /* só as cenas deste guia */
 .so-pedidos{margin:28px 0}.so-pedidos pre{white-space:pre-wrap;font:.88rem/1.55 "JetBrains Mono",monospace;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:6px 0 14px}
 .sp-et{margin:14px 0 0}
@@ -298,7 +298,7 @@
 .cv-quadro{position:relative;aspect-ratio:9/12;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(160deg,#14532d,#7f1d1d 70%,#facc15)}
 .cv-prod{position:absolute;left:50%;top:55%;transform:translate(-50%,-50%) scale(1);font-size:3.6rem;transition:transform .8s}
 .scan .cv-prod[data-at]{opacity:1}
-.cena-vid .cv-quadro:has(.cv-barra i.on) .cv-prod{transform:translate(-50%,-50%) scale(1.25)}
+.cena-vid .cv-tela:has(.cv-barra i.on) .cv-prod{transform:translate(-50%,-50%) scale(1.25)}
 .cv-brilho{position:absolute;left:58%;top:38%;font-size:1.8rem}
 .cv-barra{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:10px}
 .cv-barra i{height:8px;border-radius:999px;background:var(--line)}
@@ -456,9 +456,9 @@
 <p class="num">Trabalho 2</p>
 <h3>O vídeo (o que quem filma fazia)</h3>
 <p class="bom">A imagem aprovada ganha movimento.</p>
-<p>No estúdio de vídeo do CapCut PC, a imagem da etapa 1 vira o primeiro quadro e um modelo de vídeo, como o Seedance 2.5, da própria ByteDance, cria de 5 a 8 segundos de movimento. O pedido do kit pede movimento pequeno: a câmera se aproxima, a luz brilha, e nada novo aparece no quadro. Movimento grande é o que mais faz o produto mudar de forma.</p>
+<p>No estúdio de vídeo do CapCut PC, a imagem da etapa 1 vira o primeiro quadro e um modelo de vídeo, como o Seedance 2.5, da própria ByteDance, dá movimento a ela. O pedido do kit pede um clipe curto, de 5 a 8 segundos, e movimento pequeno: a câmera se aproxima, a luz brilha, e nada novo aparece no quadro. Movimento grande é o que mais faz o produto mudar de forma.</p>
 <p class="analogia">Como no dia a dia: o cinegrafista que faz um carrinho lento até o balcão, em vez de sair correndo pela loja.</p>
-<ul class="chips"><li>estúdio de vídeo</li><li>Seedance 2.5</li><li>5 a 8 segundos</li></ul>
+<ul class="chips"><li>estúdio de vídeo</li><li>Seedance 2.5</li><li>clipe curto</li></ul>
 </div>
 </article>
 <article class="jeito-l">
@@ -475,7 +475,7 @@
 <p class="num">Trabalho 3</p>
 <h3>A montagem (o que o editor fazia)</h3>
 <p class="bom">Você escreve o que quer, o assistente edita.</p>
-<p>Tudo cai numa linha do tempo com várias faixas, como num editor profissional. O EditPilot é um assistente que trabalha nessa linha do tempo: você escreve “tira as pausas”, “coloca legenda”, “melhora a voz”, e ele faz. O kit traz os sete pedidos na ordem, um por vez. Há também um plugin do CapCut dentro do ChatGPT: você descreve o vídeo na conversa e ele começa a montar por lá.</p>
+<p>Tudo cai numa linha do tempo com várias faixas, como num editor profissional. O EditPilot é um assistente que trabalha nessa linha do tempo: você escreve “tira as pausas”, “coloca legenda”, “melhora a voz”, e ele faz. O kit traz os sete pedidos na ordem, um por vez; o que o assistente não fizer, você faz à mão na linha do tempo. Há também um plugin do CapCut dentro do ChatGPT: você descreve o vídeo na conversa e ele começa a montar por lá.</p>
 <p class="analogia">Como no dia a dia: o editor que você orienta sentado ao lado, frase por frase, só que sem hora marcada.</p>
 <ul class="chips"><li>linha do tempo</li><li>EditPilot</li><li>plugin no ChatGPT</li></ul>
 </div>
@@ -506,7 +506,7 @@
 <h3>O que a máquina faz</h3>
 <ul class="lista sim">
 <li><div><strong>Cria a imagem e as variações</strong><span>várias opções em pouco tempo, no formato que você pediu.</span></div></li>
-<li><div><strong>Dá movimento à imagem</strong><span>de 5 a 8 segundos, a partir da foto aprovada.</span></div></li>
+<li><div><strong>Dá movimento à imagem</strong><span>a partir da foto aprovada, num clipe curto.</span></div></li>
 <li><div><strong>Faz a edição repetitiva</strong><span>cortar pausa, pôr legenda, melhorar a voz, exportar.</span></div></li>
 </ul>
 </div>
@@ -596,7 +596,7 @@
 <pre>Foto publicitária para um negócio do tipo [café / salão / loja]. Produto: [o seu produto, do jeito que ele é]. Cena: [a data: Natal, Dia das Mães, verão…]. O produto é o herói: grande, nítido, no centro, com luz de estúdio limpa e contraluz suave. Ao redor: [2 ou 3 elementos da data]. Paleta: [as cores da sua marca]. Fundo simples. Formato vertical 9:16. Deixe espaço livre em cima para o título. Sem texto escrito na imagem, sem logotipo, sem pessoas reconhecíveis.</pre>
 <p class="sp-et"><b>2. O vídeo</b> · no estúdio de vídeo, a partir da imagem aprovada</p>
 <pre>Use a imagem aprovada como primeiro quadro. Movimento de 5 a 8 segundos: a câmera se aproxima devagar do produto; o cenário se mexe de leve, a luz brilha uma vez no produto. Nada novo aparece no quadro e o produto não muda de forma. Formato 9:16.</pre>
-<p class="sp-et"><b>3. A montagem</b> · peça ao EditPilot, uma linha por vez</p>
+<p class="sp-et"><b>3. A montagem</b> · peça ao EditPilot, uma linha por vez (o que ele não fizer, faça à mão na linha do tempo)</p>
 <pre>Junte o vídeo com a imagem no fim (2 segundos parada).
 Coloque o título em cima, em letras grandes: [nome do negócio] — [a sua oferta].
 Coloque legenda automática em português.
@@ -615,7 +615,7 @@ Exporte em 9:16, na melhor qualidade.</pre>
 <p class="kicker">Vídeos</p>
 <h2>Veja o projeto em vídeo</h2>
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
-<style>.gv{--gv-a:var(--amb,var(--fill,#FACC15));--gv-l:var(--line,#272730);--gv-c:var(--card,#16161e);--gv-m:var(--mut,#9a9aa6);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0c0c10;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e9e9ee)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}</style><div class="gv"><div class="gv-grp"><h3>Shorts do projeto<span class="gv-n">1</span></h3><div class="gv-g gv-s"><div class="gv-c"><button type="button" class="gv-v" data-id="WPxzfdVJNro" aria-label="Assistir: Com o CapCut, você faz sozinho a campanha que pedia 3 profissionais"><img src="https://i.ytimg.com/vi/WPxzfdVJNro/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/WPxzfdVJNro/hqdefault.jpg'"><span class="gv-p"></span></button><p class="gv-t">Com o CapCut, você faz sozinho a campanha que pedia 3 profissionais</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
+<div class="gv"><div class="gv-grp"><h3>Shorts do projeto<span class="gv-n">1</span></h3><div class="gv-g gv-s"><div class="gv-c"><button type="button" class="gv-v" data-id="WPxzfdVJNro" aria-label="Assistir: Com o CapCut, você faz sozinho a campanha que pedia 3 profissionais"><img src="https://i.ytimg.com/vi/WPxzfdVJNro/oar2.jpg" alt="" loading="lazy" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/WPxzfdVJNro/hqdefault.jpg'"><span class="gv-p"></span></button><p class="gv-t">Com o CapCut, você faz sozinho a campanha que pedia 3 profissionais</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
 <!-- VIDEOS:FIM -->
 </div></section>
 

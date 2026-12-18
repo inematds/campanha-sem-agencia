@@ -195,7 +195,8 @@ def monta_roteiro(r):
     l.append("\n```text\n" + pedido_video(r) + "\n```\n")
     l.append("\nSe o produto mudar de forma no meio do vídeo, gere de novo com movimento menor.\n")
     l.append("\n## Etapa 3 — A montagem (o trabalho do editor)\n\n")
-    l.append("Onde: linha do tempo do CapCut PC. Peça ao assistente EditPilot, uma linha por vez:\n\n")
+    l.append("Onde: linha do tempo do CapCut PC. Peça ao assistente EditPilot, uma linha por vez "
+             "(o que ele não fizer, faça à mão na linha do tempo):\n\n")
     for i, p in enumerate(pedido_montagem(r), 1):
         l.append(f"{i}. {p}\n")
     if not r["oferta"]:

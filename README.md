@@ -31,7 +31,7 @@ Se eu não souber a oferta, deixe em branco: não invente preço nem desconto.
 | | A imagem | O vídeo | A montagem |
 |---|---|---|---|
 | Quem fazia | designer | quem filma | editor |
-| Onde fica no CapCut PC | estúdio de design (modelos como Nano Banana ou GPT Image) | estúdio de vídeo (modelos como Seedance 2.5) | linha do tempo + assistente EditPilot |
+| Onde fica no CapCut PC | estúdio de design (modelos como Nano Banana ou GPT Image) | estúdio de vídeo (modelos como Seedance 2.5) | linha do tempo + assistente EditPilot (o que ele não fizer, à mão) |
 | O kit entrega | o pedido da imagem e o da troca de tema | o pedido de movimento | os 7 pedidos na ordem |
 | Você confere | o produto igual ao real | o produto sem mudar de forma | a oferta, a legenda e o vídeo no celular |
 

@@ -31,7 +31,7 @@ Si no sé cuál será la oferta, deja el campo en blanco: no inventes precios ni
 | | La imagen | El video | La edición |
 |---|---|---|---|
 | Quién lo hacía | diseñador | quien graba | editor |
-| Dónde se hace en CapCut para PC | estudio de diseño (modelos como Nano Banana o GPT Image) | estudio de video (modelos como Seedance 2.5) | línea de tiempo + asistente EditPilot |
+| Dónde se hace en CapCut para PC | estudio de diseño (modelos como Nano Banana o GPT Image) | estudio de video (modelos como Seedance 2.5) | línea de tiempo + asistente EditPilot (lo que no haga, hazlo manualmente) |
 | El kit te da | las instrucciones para la imagen y el cambio de tema | las instrucciones para darle movimiento | las 7 instrucciones en orden |
 | Tú revisas | que el producto se vea igual que en la realidad | que el producto conserve su forma | la oferta, los subtítulos y el video en el celular |
 

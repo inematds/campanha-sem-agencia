@@ -30,7 +30,7 @@ Se o produto mudar de forma no meio do vídeo, gere de novo com movimento menor.
 
 ## Etapa 3 — A montagem (o trabalho do editor)
 
-Onde: linha do tempo do CapCut PC. Peça ao assistente EditPilot, uma linha por vez:
+Onde: linha do tempo do CapCut PC. Peça ao assistente EditPilot, uma linha por vez (o que ele não fizer, faça à mão na linha do tempo):
 
 1. Junte o vídeo da etapa 2 com a imagem da etapa 1 no fim (2 segundos parada).
 2. Coloque o título em cima, em letras grandes: Café da Esquina — [A SUA OFERTA — escreva você].

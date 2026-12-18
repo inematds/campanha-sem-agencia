@@ -31,7 +31,7 @@ If I don't know what my offer is, leave it blank. Don't make up a price or disco
 | | Image | Video | Editing |
 |---|---|---|---|
 | Who used to do it | designer | videographer | editor |
-| Where to do it in CapCut for PC | design studio (models like Nano Banana or GPT Image) | video studio (models like Seedance 2.5) | timeline + EditPilot assistant |
+| Where to do it in CapCut for PC | design studio (models like Nano Banana or GPT Image) | video studio (models like Seedance 2.5) | timeline + EditPilot assistant (whatever it doesn’t do, do manually) |
 | What the kit provides | the image prompt and the prompt for switching themes | the motion prompt | the 7 prompts in order |
 | What you check | the product looks like the real thing | the product keeps its shape | the offer, the caption and how the video looks on your phone |
 
