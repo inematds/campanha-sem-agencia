@@ -47,6 +47,14 @@ Abre [`prompts/PROMPTS.md`](prompts/PROMPTS.md), reemplaza lo que está entre `[
 
 No hay instalador. El kit es una carpeta con el script, las instrucciones y un ejemplo. Repositorio: https://github.com/inematds/campanha-sem-agencia
 
+## Cuánto cuesta
+
+La guía y el kit son gratuitos, y CapCut se descarga gratis. La IA de CapCut, que genera la imagen y el video, usa créditos: revisa el precio en el sitio oficial. Si quieres que Claude Code o Codex te haga las preguntas, eso consume el límite de tu plan. Si copias las instrucciones a mano, te ahorras esa parte.
+
+- **🧠 IA:** Opcional: Claude Code o Codex lee el kit, te hace las preguntas y te muestra el guion listo. Eso consume el límite de tu plan.
+- **⚙️ Programa, sin IA:** campanha.py te hace 9 preguntas y redacta el guion, las instrucciones y la lista de revisión. Funciona en tu computadora, sin internet y sin gastar IA.
+- **🔌 Servicio externo:** El kit no llama a ninguna API. Tú pegas las instrucciones en CapCut PC, y su IA usa créditos. Revisa el precio en el sitio oficial.
+
 ## Qué incluye el kit
 
 Este kit te ayuda a crear por tu cuenta en CapCut PC la imagen y el video de tu campaña para una fecha especial, y a editar el video con instrucciones listas para pegar. Para eso, recibes lo siguiente:

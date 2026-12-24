@@ -47,6 +47,14 @@ Abra [`prompts/PROMPTS.md`](prompts/PROMPTS.md), troque o que está entre `[colc
 
 Não há instalador: o kit é uma pasta com o script, os pedidos e um exemplo. Repositório: https://github.com/inematds/campanha-sem-agencia
 
+## Quanto custa
+
+O guia e o kit são gratuitos, e o CapCut baixa grátis. A IA do CapCut, que faz a imagem e o vídeo, usa créditos: confira o preço no site oficial. Se quiser que o Claude Code ou o Codex faça as perguntas, isso gasta o limite do seu plano. Copiar os pedidos à mão dispensa essa parte.
+
+- **🧠 IA:** Opcional: o Claude Code ou o Codex lê o kit, faz as perguntas e mostra o roteiro pronto. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O campanha.py faz 9 perguntas e escreve o roteiro, os pedidos e a lista de conferência. Roda no seu computador, sem internet e sem gastar IA.
+- **🔌 Serviço externo:** O kit não chama nenhuma API. Você cola os pedidos no CapCut PC, e a IA dele usa créditos. Confira o preço no site oficial.
+
 ## O que vem no kit
 
 Este kit serve para você montar sozinho, no CapCut PC, a imagem, o vídeo e a montagem da campanha da sua data, com pedidos prontos para colar. Para isso, você recebe:

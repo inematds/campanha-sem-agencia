@@ -47,6 +47,14 @@ Open [`prompts/PROMPTS.md`](prompts/PROMPTS.md), replace the text in `[brackets]
 
 The kit comes as a folder with the script, the prompts and an example. It needs no installer. Repository: https://github.com/inematds/campanha-sem-agencia
 
+## How much it costs
+
+The guide and the kit are free, and CapCut is free to download. CapCut's AI, which creates the image and the video, uses credits: check the pricing on the official website. If you want Claude Code or Codex to ask you the questions, that counts against your plan's usage limit. Copying the prompts by hand skips that part.
+
+- **🧠 AI:** Optional: Claude Code or Codex reads the kit, asks the questions, and shows you the finished plan. This counts against your plan's usage limit.
+- **⚙️ Software, no AI:** campanha.py asks 9 questions and writes the plan, the prompts, and the checklist. It runs on your computer, with no internet and no AI usage.
+- **🔌 External service:** The kit doesn't call any API. You paste the prompts into CapCut PC, and its AI uses credits. Check the pricing on the official website.
+
 ## What’s in the kit
 
 This kit helps you create the image, animate it, and put the video together on your own in CapCut PC for your special occasion, with ready-to-use prompts you can paste in. Here’s what you get:
