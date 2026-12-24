@@ -47,6 +47,24 @@ Abra [`prompts/PROMPTS.md`](prompts/PROMPTS.md), troque o que está entre `[colc
 
 Não há instalador: o kit é uma pasta com o script, os pedidos e um exemplo. Repositório: https://github.com/inematds/campanha-sem-agencia
 
+## O que vem no kit
+
+Este kit serve para você montar sozinho, no CapCut PC, a imagem, o vídeo e a montagem da campanha da sua data, com pedidos prontos para colar. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Programa que monta o roteiro](campanha.py)**: faz 9 perguntas sobre o seu negócio e escreve o roteiro das três etapas, com os pedidos já preenchidos.
+- **[Pedidos prontos para copiar](prompts/PROMPTS.md)**: traz os pedidos de imagem, vídeo e montagem; você troca o que está entre colchetes e cola no CapCut.
+- **[Temas prontos](campanha.py)**: sugere cenário, enfeites e cores para 11 datas e estações, e aceita outro tema que você escrever.
+- **[Troca de tema](exemplos/cafe/minha-campanha/troca-de-tema.md)**: pede à IA para mudar só o cenário e as cores de uma peça antiga, mantendo o produto igual.
+- **[Lista do que só você decide](exemplos/cafe/minha-campanha/criterio.md)**: lembra as 4 decisões que são suas e mostra 7 pontos para conferir antes de postar.
+
+**O que vem junto**
+
+- **[Exemplo de um café de bairro](exemplos/cafe)**: mostra as respostas de um café fictício e os textos que o programa escreveu a partir delas.
+- **[Manual para refazer o kit](PLAYBOOK.md)**: explica as decisões do kit e traz o pedido para a sua IA construir ou adaptar um igual.
+- **[Testes do programa](testes/test_campanha.py)**: confere em 20 testes se o programa segue as regras, como não inventar a oferta que ficou em branco.
+
 ---
 
 ## Instalação técnica

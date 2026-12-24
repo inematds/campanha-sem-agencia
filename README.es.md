@@ -47,6 +47,24 @@ Abre [`prompts/PROMPTS.md`](prompts/PROMPTS.md), reemplaza lo que está entre `[
 
 No hay instalador. El kit es una carpeta con el script, las instrucciones y un ejemplo. Repositorio: https://github.com/inematds/campanha-sem-agencia
 
+## Qué incluye el kit
+
+Este kit te ayuda a crear por tu cuenta en CapCut PC la imagen y el video de tu campaña para una fecha especial, y a editar el video con instrucciones listas para pegar. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Programa que prepara el guion](campanha.py)**: te hace 9 preguntas sobre tu negocio y prepara el guion de las tres etapas con las instrucciones ya completadas.
+- **[Instrucciones listas para copiar (en portugués)](prompts/PROMPTS.md)**: incluye las instrucciones de imagen, video y edición. Cambia lo que está entre corchetes y pégalas en CapCut.
+- **[Temas listos para usar](campanha.py)**: sugiere escenarios, adornos y colores para 11 fechas y temporadas, y te permite escribir tu propio tema.
+- **[Cambio de tema (en portugués)](exemplos/cafe/minha-campanha/troca-de-tema.md)**: le pide a la IA que cambie solo el escenario y los colores de una pieza anterior y conserve el producto tal como está.
+- **[Lista de lo que solo tú decides (en portugués)](exemplos/cafe/minha-campanha/criterio.md)**: te recuerda las 4 decisiones que te corresponden y te muestra 7 puntos que debes revisar antes de publicar.
+
+**Qué más incluye**
+
+- **[Ejemplo de una cafetería de barrio](exemplos/cafe)**: muestra las respuestas de una cafetería ficticia y los textos que el programa escribió a partir de ellas.
+- **[Manual para recrear el kit (en portugués)](PLAYBOOK.md)**: explica las decisiones detrás del kit e incluye una instrucción para que tu IA cree uno igual o lo adapte.
+- **[Pruebas del programa](testes/test_campanha.py)**: comprueba con 20 pruebas que el programa siga las reglas, como dejar la oferta en blanco si no la indicaste.
+
 ---
 
 ## Instalación técnica

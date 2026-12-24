@@ -47,6 +47,24 @@ Open [`prompts/PROMPTS.md`](prompts/PROMPTS.md), replace the text in `[brackets]
 
 The kit comes as a folder with the script, the prompts and an example. It needs no installer. Repository: https://github.com/inematds/campanha-sem-agencia
 
+## What’s in the kit
+
+This kit helps you create the image, animate it, and put the video together on your own in CapCut PC for your special occasion, with ready-to-use prompts you can paste in. Here’s what you get:
+
+**The main pieces**
+
+- **[Campaign planning program](campanha.py)**: asks 9 questions about your business and writes a three-step plan with the prompts already filled in.
+- **[Ready-to-use prompts (in Portuguese)](prompts/PROMPTS.md)**: gives you prompts for the image, video, and edit. Replace the text in brackets and paste the prompts into CapCut.
+- **[Ready-to-use themes](campanha.py)**: suggests settings, decorations, and colors for 11 occasions and seasons and lets you enter your own theme.
+- **[Theme change (in Portuguese)](exemplos/cafe/minha-campanha/troca-de-tema.md)**: asks the AI to change only the setting and colors of an old ad while keeping the product the same.
+- **[Decision and posting checklist (in Portuguese)](exemplos/cafe/minha-campanha/criterio.md)**: lists the 4 decisions only you can make and 7 things to check before posting.
+
+**What else comes with the kit**
+
+- **[Neighborhood café example](exemplos/cafe)**: shows how a fictional café answered the questions and what the program wrote from those answers.
+- **[Guide to rebuilding the kit (in Portuguese)](PLAYBOOK.md)**: explains the choices behind the kit and includes a prompt your AI can use to rebuild or adapt it.
+- **[Program tests](testes/test_campanha.py)**: runs 20 tests to check that the program follows the rules, including leaving the offer blank when you do.
+
 ---
 
 ## Technical setup
